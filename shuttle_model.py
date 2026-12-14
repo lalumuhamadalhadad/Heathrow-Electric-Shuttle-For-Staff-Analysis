@@ -1,25 +1,3 @@
-"""
-Heathrow staff-shuttle model, Steps B-D.
-
-Step B  demand: solo drivers in bus-gap cells -> switchers -> riders -> trips -> fleet
-Step C  carbon: car emissions avoided minus shuttle electricity (incl. empty running),
-        location- and market-based electricity, on the full and the reporting boundary;
-        break-even occupancy O* = k(1+r)eG/F_car
-Step D  uncertainty:
-        - one-at-a-time tornado (11 inputs)
-        - bounding low/high cases (every input at its worse/better end)
-        - Monte Carlo, 10,000 draws, triangular marginals, Gaussian copula for
-          correlated inputs (independent run kept for comparison)
-        - rank (Spearman) sensitivity from the independent Monte Carlo
-        - service/policy scenarios S1, S2, S3, P, H30 (inputs.json "scenarios")
-        - structural tests: gap rule, routing rule, rail cut-off and a rail-aware
-          set for Ealing/Richmond
-        - break-even occupancy contour and break-even switching rate
-        - car-km and Slough-Windsor pilot checks
-        - screening of vehicle and battery production + joint sensitivity (main run only)
-
-All numbers come from inputs.json (value, label, source, range); nothing is hard-coded here.
-Needs outputs/gap_cells/ from gap_exposure.py (run_all.py runs the steps in order).
 
 Usage:
     python shuttle_model.py              -> outputs/main/      (all results in the report)
