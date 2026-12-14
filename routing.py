@@ -1,17 +1,3 @@
-"""Step A: bus routing with r5py on GTFS timetables and an OpenStreetMap street network.
-
-For 24 home points (town centres + neighbourhoods in seven areas), 3 Heathrow destinations
-(Central Bus Station, T4, T5), 7 shift hours and 4 dated days (Tue 27 and Thu 29 Oct, Sat 31 Oct,
-Sun 1 Nov 2026), r5py computes bus/coach trip times (walk + wait at stop + ride):
-
-  1. GTFS audit: feed validity dates and the services calling near the Slough and Windsor points,
-     de-duplicated across the London and South East feeds.
-  2. To work: the trip time for every departure 10-120 min before the shift start, so
-     gap_exposure.py can apply the gap rule (no feasible trip of 60 min or less)  -> to_work.csv
-  3. Home: the shortest trip home when leaving the terminal 0-30 min after the shift ends
-     (9 h after the start; 23:00 and 00:00 ends as a late-shift check)              -> home.csv
-  4. Detailed itineraries (routes used) for decisive Slough journeys, if r5py supports it.
-
 Raw data (not in the repository, see README): BODS GTFS zips for London and South East and an
 OpenStreetMap .osm.pbf extract, in raw_data/ (or --data / HEATHROW_RAW_DATA). Needs Java 21 and
 the packages in requirements-routing.txt.
