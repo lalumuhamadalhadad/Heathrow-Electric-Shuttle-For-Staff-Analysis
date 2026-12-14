@@ -3,6 +3,7 @@ OpenStreetMap .osm.pbf extract, in raw_data/ (or --data / HEATHROW_RAW_DATA). Ne
 the packages in requirements-routing.txt.
 Run:  python routing.py [--data PATH_TO_raw_data] [--quick] [--audit-only]
 Outputs: data/routing/
+The work for this routing started October 2026
 """
 import argparse, datetime as dt, math, os, shutil, sys, tempfile, zipfile
 from pathlib import Path
