@@ -1,25 +1,3 @@
-"""Step A: bus-gap exposure by area and shift hour (Fig. 2), from the frozen r5py routing results.
-
-Input: data/routing/to_work.csv (routing.py: r5py on BODS GTFS + OpenStreetMap, feed dated 22 Oct 2026;
-24 home points x 3 terminals x 7 shift hours x 4 days). Output: outputs/gap_cells/ (model input).
-
-Raw rows: one per (date, shift, home point, terminal, departure offset b = 10..120 min before the shift),
-travel_time = r5py trip minutes (walk + wait at stop + ride, median over a 5-min departure window).
-A departure is FEASIBLE if travel_time <= b (arrives by shift start).
-  rule A  (base rule, as in the Methods): gap if no feasible departure has travel_time <= 60
-  rule B  (alternative): gap if the latest feasible departure (smallest b) has travel_time > 60, or none
-Weights g[c,h] = share of point x terminal x day combinations that are gaps; the Windsor town-centre
-point is excluded (snapping artefact: it returns no connection although routes 703, 8 and 5 call within 0.8 km).
-Rules written to outputs/gap_cells/gap_exposure.csv:
-  base (A, weekdays, 3 terminals), v2rule (B, weekdays, 3 terminals), cbs (A, CBS only), best (A, best
-  terminal), weekend (A, Sat+Sun), base45 / base75 (A with 45 / 75 min), v1 (original single-point Step A run).
-Also the decisive-journey table for Slough: slough_decisive_journeys.csv.
-
-Shift END (home): from data/routing/home.csv (routing.py), share of
-(home point x terminal x day) combinations where the trip home after the shift is over 60 min or
-impossible -> gap_exposure_home.csv.
-Fig. 2: outputs/figures/fig_gap_exposure.png, (a) to work (base rule, weekdays), (b) home.
-"""
 from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
