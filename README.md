@@ -42,28 +42,6 @@ The raw files are large and are not stored in this repository:
 
 The routing takes a few hours. Timetables change, so a fresh download will not match the October 2026 results exactly.
 
-## Key results
-
-Western corridors (Windsor, Staines, Slough), fixed-route electric minibus, 20% switching rate, location-based electricity:
-
-| Result | Value | File |
-|---|---|---|
-| Central net saving | 202 t CO2e/yr (56 loaded trips/day, peak fleet 12) | `outputs/main/summary.csv` |
-| Monte Carlo median (5–95%) | 157 t (78–262 t) | `outputs/main/montecarlo.csv` |
-| Marginal electricity factor (×1.25) | 183 t | `outputs/marginal/summary.csv` |
-| After vehicle and battery production (screening) | about 118–145 t | `outputs/main/production_check.csv` |
-
-## Core equations
-
-For corridor *c* and shift hour *h*:
-
-1. Solo drivers in a gap cell: G<sub>c,h</sub> = N · o<sub>c</sub> · a<sub>h</sub> · s · g<sub>c,h</sub>
-2. Switchers: R<sub>c</sub> = α · Σ<sub>h</sub> G<sub>c,h</sub>
-3. Loaded trips per day: 2 · Σ<sub>h</sub> ⌈riders<sub>c,h</sub> / (capacity × design load)⌉
-4. Car emissions avoided: R<sub>c</sub> · 2D · d<sub>c</sub> · F<sub>car</sub>
-5. Shuttle emissions: annual trips · k · d<sub>c</sub> · (1 + r) · e · G<sub>elec</sub>
-6. Break-even occupancy: O* = k(1 + r) e G<sub>elec</sub> / F<sub>car</sub>
-
 ## Data sources
 
 | Data | Source | Licence |
