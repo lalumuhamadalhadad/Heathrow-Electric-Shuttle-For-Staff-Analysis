@@ -1,4 +1,4 @@
-"""Run the full analysis in order and, with --check, confirm the results are reproduced.
+"""Run the full analysis in order.
 
     python run_all.py              gap exposure -> model (main) -> model (marginal electricity test)
     python run_all.py --check      as above, then compare every CSV in outputs/ with the committed version
