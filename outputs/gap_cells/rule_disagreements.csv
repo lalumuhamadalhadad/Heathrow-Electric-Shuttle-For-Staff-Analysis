@@ -1,0 +1,117 @@
+date,shift_time,point,area,terminal,min_trip,latest_trip,latest_b,gap_A,gap_B
+Tue 27 Oct 2026,02:00,Slough,Slough,CBS,53.0,64.0,70.0,False,True
+Tue 27 Oct 2026,05:00,Langley,Slough,T4,55.0,71.0,80.0,False,True
+Tue 27 Oct 2026,05:00,Datchet,Windsor,CBS,32.0,75.0,80.0,False,True
+Tue 27 Oct 2026,05:00,Egham Hythe,Staines,T4,43.0,68.0,70.0,False,True
+Tue 27 Oct 2026,05:00,Egham Hythe,Staines,T5,49.0,67.0,70.0,False,True
+Tue 27 Oct 2026,06:00,Acton,Ealing,T4,55.0,73.0,80.0,False,True
+Tue 27 Oct 2026,06:00,Britwell,Slough,CBS,60.0,79.0,80.0,False,True
+Tue 27 Oct 2026,06:00,Richmond,Richmond,CBS,57.0,68.0,80.0,False,True
+Tue 27 Oct 2026,06:00,Staines,Staines,CBS,47.0,69.0,70.0,False,True
+Tue 27 Oct 2026,06:00,Ashford,Staines,CBS,37.0,89.0,90.0,False,True
+Tue 27 Oct 2026,06:00,Egham Hythe,Staines,T5,59.0,69.0,70.0,False,True
+Tue 27 Oct 2026,07:00,Ealing,Ealing,CBS,58.0,71.0,80.0,False,True
+Tue 27 Oct 2026,07:00,Ealing,Ealing,T5,58.0,69.0,70.0,False,True
+Tue 27 Oct 2026,07:00,Cippenham,Slough,CBS,59.0,61.0,70.0,False,True
+Tue 27 Oct 2026,07:00,Richmond,Richmond,CBS,58.0,78.0,80.0,False,True
+Tue 27 Oct 2026,07:00,Twickenham,Richmond,T5,58.0,69.0,70.0,False,True
+Tue 27 Oct 2026,07:00,Teddington,Richmond,CBS,48.0,68.0,70.0,False,True
+Tue 27 Oct 2026,07:00,Staines,Staines,CBS,58.0,61.0,70.0,False,True
+Tue 27 Oct 2026,07:00,Ashford,Staines,CBS,49.0,68.0,70.0,False,True
+Tue 27 Oct 2026,08:00,Langley,Slough,T4,50.0,63.0,70.0,False,True
+Tue 27 Oct 2026,08:00,Britwell,Slough,CBS,59.0,70.0,90.0,False,True
+Tue 27 Oct 2026,08:00,Teddington,Richmond,T5,51.0,63.0,70.0,False,True
+Tue 27 Oct 2026,08:00,Staines,Staines,CBS,59.0,62.0,80.0,False,True
+Tue 27 Oct 2026,13:00,Ealing,Ealing,T5,59.0,63.0,70.0,False,True
+Tue 27 Oct 2026,13:00,Southall,Ealing,CBS,58.0,68.0,70.0,False,True
+Tue 27 Oct 2026,13:00,Southall,Ealing,T5,58.0,62.0,70.0,False,True
+Tue 27 Oct 2026,13:00,Langley,Slough,T4,55.0,63.0,70.0,False,True
+Tue 27 Oct 2026,13:00,Richmond,Richmond,T4,58.0,64.0,70.0,False,True
+Tue 27 Oct 2026,13:00,Teddington,Richmond,T5,57.0,63.0,70.0,False,True
+Tue 27 Oct 2026,13:00,Staines,Staines,CBS,57.0,69.0,70.0,False,True
+Thu 29 Oct 2026,02:00,Slough,Slough,CBS,53.0,64.0,70.0,False,True
+Thu 29 Oct 2026,05:00,Langley,Slough,T4,55.0,71.0,80.0,False,True
+Thu 29 Oct 2026,05:00,Datchet,Windsor,CBS,32.0,75.0,80.0,False,True
+Thu 29 Oct 2026,05:00,Egham Hythe,Staines,T4,43.0,68.0,70.0,False,True
+Thu 29 Oct 2026,05:00,Egham Hythe,Staines,T5,49.0,67.0,70.0,False,True
+Thu 29 Oct 2026,06:00,Acton,Ealing,T4,55.0,66.0,70.0,False,True
+Thu 29 Oct 2026,06:00,Britwell,Slough,CBS,60.0,79.0,80.0,False,True
+Thu 29 Oct 2026,06:00,Richmond,Richmond,CBS,57.0,68.0,80.0,False,True
+Thu 29 Oct 2026,06:00,Staines,Staines,CBS,47.0,69.0,70.0,False,True
+Thu 29 Oct 2026,06:00,Ashford,Staines,CBS,37.0,89.0,90.0,False,True
+Thu 29 Oct 2026,06:00,Egham Hythe,Staines,T5,59.0,69.0,70.0,False,True
+Thu 29 Oct 2026,07:00,Ealing,Ealing,CBS,58.0,71.0,80.0,False,True
+Thu 29 Oct 2026,07:00,Ealing,Ealing,T5,58.0,69.0,70.0,False,True
+Thu 29 Oct 2026,07:00,Acton,Ealing,T4,59.0,66.0,70.0,False,True
+Thu 29 Oct 2026,07:00,Cippenham,Slough,CBS,59.0,61.0,70.0,False,True
+Thu 29 Oct 2026,07:00,Richmond,Richmond,CBS,58.0,78.0,80.0,False,True
+Thu 29 Oct 2026,07:00,Twickenham,Richmond,T5,58.0,69.0,70.0,False,True
+Thu 29 Oct 2026,07:00,Teddington,Richmond,CBS,48.0,68.0,70.0,False,True
+Thu 29 Oct 2026,07:00,Staines,Staines,CBS,58.0,61.0,70.0,False,True
+Thu 29 Oct 2026,07:00,Ashford,Staines,CBS,49.0,68.0,70.0,False,True
+Thu 29 Oct 2026,08:00,Langley,Slough,T4,50.0,63.0,70.0,False,True
+Thu 29 Oct 2026,08:00,Britwell,Slough,CBS,59.0,70.0,90.0,False,True
+Thu 29 Oct 2026,08:00,Teddington,Richmond,T5,51.0,61.0,70.0,False,True
+Thu 29 Oct 2026,08:00,Staines,Staines,CBS,59.0,62.0,80.0,False,True
+Thu 29 Oct 2026,13:00,Ealing,Ealing,T5,59.0,61.0,70.0,False,True
+Thu 29 Oct 2026,13:00,Southall,Ealing,CBS,58.0,68.0,70.0,False,True
+Thu 29 Oct 2026,13:00,Langley,Slough,T4,55.0,63.0,70.0,False,True
+Thu 29 Oct 2026,13:00,Richmond,Richmond,T4,58.0,64.0,70.0,False,True
+Thu 29 Oct 2026,13:00,Teddington,Richmond,T5,53.0,61.0,70.0,False,True
+Thu 29 Oct 2026,13:00,Staines,Staines,CBS,57.0,69.0,70.0,False,True
+Sat 31 Oct 2026,02:00,Slough,Slough,CBS,54.0,64.0,70.0,False,True
+Sat 31 Oct 2026,04:00,Ealing,Ealing,T5,56.0,66.0,80.0,False,True
+Sat 31 Oct 2026,04:00,Cippenham,Slough,T5,58.0,68.0,80.0,False,True
+Sat 31 Oct 2026,05:00,Ealing,Ealing,T4,43.0,62.0,70.0,False,True
+Sat 31 Oct 2026,05:00,Ealing,Ealing,T5,56.0,66.0,70.0,False,True
+Sat 31 Oct 2026,05:00,Langley,Slough,T4,55.0,71.0,80.0,False,True
+Sat 31 Oct 2026,05:00,Datchet,Windsor,CBS,32.0,74.0,80.0,False,True
+Sat 31 Oct 2026,05:00,Egham Hythe,Staines,T4,43.0,68.0,70.0,False,True
+Sat 31 Oct 2026,05:00,Egham Hythe,Staines,T5,49.0,67.0,70.0,False,True
+Sat 31 Oct 2026,06:00,Britwell,Slough,CBS,58.0,68.0,70.0,False,True
+Sat 31 Oct 2026,06:00,Ashford,Staines,CBS,37.0,69.0,70.0,False,True
+Sat 31 Oct 2026,06:00,Egham Hythe,Staines,T4,45.0,69.0,70.0,False,True
+Sat 31 Oct 2026,06:00,Egham Hythe,Staines,T5,59.0,69.0,70.0,False,True
+Sat 31 Oct 2026,07:00,Ealing,Ealing,T5,56.0,65.0,70.0,False,True
+Sat 31 Oct 2026,07:00,Twickenham,Richmond,T5,56.0,64.0,70.0,False,True
+Sat 31 Oct 2026,07:00,Staines,Staines,CBS,48.0,66.0,70.0,False,True
+Sat 31 Oct 2026,07:00,Egham Hythe,Staines,T5,52.0,62.0,70.0,False,True
+Sat 31 Oct 2026,08:00,Ealing,Ealing,CBS,56.0,66.0,70.0,False,True
+Sat 31 Oct 2026,08:00,Ealing,Ealing,T5,59.0,61.0,70.0,False,True
+Sat 31 Oct 2026,08:00,Cippenham,Slough,CBS,58.0,65.0,90.0,False,True
+Sat 31 Oct 2026,08:00,Richmond,Richmond,T5,59.0,63.0,70.0,False,True
+Sat 31 Oct 2026,08:00,Twickenham,Richmond,T5,58.0,61.0,70.0,False,True
+Sat 31 Oct 2026,13:00,Ealing,Ealing,T5,59.0,65.0,70.0,False,True
+Sat 31 Oct 2026,13:00,Datchet,Windsor,CBS,57.0,78.0,90.0,False,True
+Sat 31 Oct 2026,13:00,Stanwell,Staines,CBS,55.0,68.0,80.0,False,True
+Sun 1 Nov 2026,02:00,Hillingdon,Hillingdon,T4,52.0,61.0,70.0,False,True
+Sun 1 Nov 2026,02:00,Slough,Slough,CBS,53.0,64.0,70.0,False,True
+Sun 1 Nov 2026,05:00,Ealing,Ealing,T4,54.0,63.0,70.0,False,True
+Sun 1 Nov 2026,05:00,Langley,Slough,T4,55.0,71.0,80.0,False,True
+Sun 1 Nov 2026,05:00,Cippenham,Slough,T5,58.0,68.0,70.0,False,True
+Sun 1 Nov 2026,05:00,Datchet,Windsor,CBS,32.0,75.0,80.0,False,True
+Sun 1 Nov 2026,05:00,Egham Hythe,Staines,T4,43.0,69.0,70.0,False,True
+Sun 1 Nov 2026,05:00,Egham Hythe,Staines,T5,49.0,67.0,70.0,False,True
+Sun 1 Nov 2026,06:00,Cippenham,Slough,T5,60.0,66.0,90.0,False,True
+Sun 1 Nov 2026,06:00,Richmond,Richmond,CBS,57.0,68.0,80.0,False,True
+Sun 1 Nov 2026,06:00,Staines,Staines,CBS,47.0,68.0,70.0,False,True
+Sun 1 Nov 2026,06:00,Ashford,Staines,CBS,37.0,88.0,90.0,False,True
+Sun 1 Nov 2026,06:00,Stanwell,Staines,CBS,36.0,68.0,70.0,False,True
+Sun 1 Nov 2026,06:00,Egham Hythe,Staines,T4,45.0,69.0,70.0,False,True
+Sun 1 Nov 2026,06:00,Egham Hythe,Staines,T5,59.0,69.0,70.0,False,True
+Sun 1 Nov 2026,07:00,Ealing,Ealing,CBS,60.0,79.0,80.0,False,True
+Sun 1 Nov 2026,07:00,Britwell,Slough,CBS,58.0,89.0,90.0,False,True
+Sun 1 Nov 2026,07:00,Richmond,Richmond,CBS,58.0,69.0,70.0,False,True
+Sun 1 Nov 2026,07:00,Twickenham,Richmond,CBS,48.0,79.0,80.0,False,True
+Sun 1 Nov 2026,07:00,Teddington,Richmond,CBS,48.0,69.0,70.0,False,True
+Sun 1 Nov 2026,07:00,Staines,Staines,CBS,58.0,69.0,70.0,False,True
+Sun 1 Nov 2026,07:00,Ashford,Staines,CBS,58.0,79.0,80.0,False,True
+Sun 1 Nov 2026,07:00,Stanwell,Staines,CBS,50.0,69.0,70.0,False,True
+Sun 1 Nov 2026,07:00,Egham Hythe,Staines,T5,52.0,62.0,70.0,False,True
+Sun 1 Nov 2026,08:00,Datchet,Windsor,CBS,59.0,79.0,110.0,False,True
+Sun 1 Nov 2026,08:00,Egham Hythe,Staines,T5,45.0,63.0,70.0,False,True
+Sun 1 Nov 2026,13:00,Ealing,Ealing,T5,59.0,68.0,70.0,False,True
+Sun 1 Nov 2026,13:00,Southall,Ealing,T5,60.0,68.0,70.0,False,True
+Sun 1 Nov 2026,13:00,Langley,Slough,T4,53.0,63.0,70.0,False,True
+Sun 1 Nov 2026,13:00,Datchet,Windsor,CBS,54.0,76.0,90.0,False,True
+Sun 1 Nov 2026,13:00,Egham Hythe,Staines,T4,50.0,69.0,70.0,False,True

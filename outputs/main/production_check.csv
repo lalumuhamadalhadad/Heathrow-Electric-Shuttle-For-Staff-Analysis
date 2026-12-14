@@ -1,0 +1,3 @@
+case,vehicle_t,battery_t,lifetime_km,g_per_vkm,west_shuttle_vkm,fleet,km_per_vehicle_year,production_t_per_year,shuttle_electricity_t,net_t_central,net_minus_production_t,share_of_net_pct,car_t_avoided,electricity_plus_production_share_of_car_pct,huber_battery_kgCO2e_per_kWh,review_median_q25_q75
+A: Huber lifetime,21.25,7.7,140000,151.8,553339,12,46112,84.0,74.7,201.9,117.9,41.6,276.6,57.4,233,120/70/175
+"B: double lifetime, one battery replacement",21.25,7.7,280000,103.4,553339,12,46112,57.2,74.7,201.9,144.7,28.3,276.6,47.7,233,120/70/175

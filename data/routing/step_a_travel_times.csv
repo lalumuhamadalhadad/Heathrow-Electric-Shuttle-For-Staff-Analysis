@@ -1,0 +1,50 @@
+origin,name,borough,share,arrive_by,leave_home,total_minutes,trip_minutes,wait_at_heathrow,status,solo_drivers_in_gap
+Hounslow,Hounslow,Hounslow,0.14,02:00,01:20,40.0,27.0,13.0,OK,0
+Hillingdon,Hillingdon,Hillingdon,0.13,02:00,00:50,70.0,43.0,27.0,OK,0
+Ealing,Ealing,Ealing,0.08,02:00,00:50,70.0,57.0,13.0,OK,0
+Slough,Slough,Slough,0.06,02:00,00:50,70.0,64.0,6.0,over 60 min,150
+Richmond,Richmond,Richmond,0.04,02:00,00:50,70.0,57.0,13.0,OK,0
+Windsor,Windsor,Windsor,0.015,02:00,,,,,no connection,37
+Staines,Staines,Staines,0.015,02:00,00:20,100.0,82.0,18.0,over 60 min,37
+Hounslow,Hounslow,Hounslow,0.14,04:00,03:20,40.0,27.0,13.0,OK,0
+Hillingdon,Hillingdon,Hillingdon,0.13,04:00,02:50,70.0,44.0,26.0,OK,0
+Ealing,Ealing,Ealing,0.08,04:00,02:40,80.0,66.0,14.0,over 60 min,266
+Slough,Slough,Slough,0.06,04:00,03:20,40.0,34.0,6.0,OK,0
+Richmond,Richmond,Richmond,0.04,04:00,02:40,80.0,66.0,14.0,over 60 min,133
+Windsor,Windsor,Windsor,0.015,04:00,,,,,no connection,50
+Staines,Staines,Staines,0.015,04:00,03:00,60.0,48.0,12.0,OK,0
+Hounslow,Hounslow,Hounslow,0.14,05:00,04:20,40.0,28.0,12.0,OK,0
+Hillingdon,Hillingdon,Hillingdon,0.13,05:00,03:50,70.0,45.0,25.0,OK,0
+Ealing,Ealing,Ealing,0.08,05:00,03:50,70.0,56.0,14.0,OK,0
+Slough,Slough,Slough,0.06,05:00,04:20,40.0,35.0,5.0,OK,0
+Richmond,Richmond,Richmond,0.04,05:00,03:40,80.0,66.0,14.0,over 60 min,200
+Windsor,Windsor,Windsor,0.015,05:00,,,,,no connection,75
+Staines,Staines,Staines,0.015,05:00,04:00,60.0,47.0,13.0,OK,0
+Hounslow,Hounslow,Hounslow,0.14,06:00,05:20,40.0,29.0,11.0,OK,0
+Hillingdon,Hillingdon,Hillingdon,0.13,06:00,05:10,50.0,40.0,10.0,OK,0
+Ealing,Ealing,Ealing,0.08,06:00,04:40,80.0,68.0,12.0,over 60 min,333
+Slough,Slough,Slough,0.06,06:00,05:20,40.0,39.0,1.0,OK,0
+Richmond,Richmond,Richmond,0.04,06:00,04:40,80.0,68.0,12.0,over 60 min,166
+Windsor,Windsor,Windsor,0.015,06:00,,,,,no connection,62
+Staines,Staines,Staines,0.015,06:00,04:50,70.0,69.0,1.0,over 60 min,62
+Hounslow,Hounslow,Hounslow,0.14,07:00,06:10,50.0,42.0,8.0,OK,0
+Hillingdon,Hillingdon,Hillingdon,0.13,07:00,06:00,60.0,58.0,2.0,OK,0
+Ealing,Ealing,Ealing,0.08,07:00,05:40,80.0,71.0,9.0,over 60 min,300
+Slough,Slough,Slough,0.06,07:00,06:10,50.0,41.0,9.0,OK,0
+Richmond,Richmond,Richmond,0.04,07:00,05:40,80.0,78.0,2.0,over 60 min,150
+Windsor,Windsor,Windsor,0.015,07:00,,,,,no connection,56
+Staines,Staines,Staines,0.015,07:00,05:50,70.0,61.0,9.0,over 60 min,56
+Hounslow,Hounslow,Hounslow,0.14,08:00,06:50,70.0,46.0,24.0,OK,0
+Hillingdon,Hillingdon,Hillingdon,0.13,08:00,06:40,80.0,56.0,24.0,OK,0
+Ealing,Ealing,Ealing,0.08,08:00,06:20,100.0,76.0,24.0,over 60 min,333
+Slough,Slough,Slough,0.06,08:00,07:00,60.0,38.0,22.0,OK,0
+Richmond,Richmond,Richmond,0.04,08:00,06:20,100.0,76.0,24.0,over 60 min,166
+Windsor,Windsor,Windsor,0.015,08:00,,,,,no connection,62
+Staines,Staines,Staines,0.015,08:00,06:40,80.0,62.0,18.0,over 60 min,62
+Hounslow,Hounslow,Hounslow,0.14,13:00,12:10,50.0,49.0,1.0,OK,0
+Hillingdon,Hillingdon,Hillingdon,0.13,13:00,12:00,60.0,59.0,1.0,OK,0
+Ealing,Ealing,Ealing,0.08,13:00,11:40,80.0,79.0,1.0,over 60 min,300
+Slough,Slough,Slough,0.06,13:00,12:10,50.0,38.0,12.0,OK,0
+Richmond,Richmond,Richmond,0.04,13:00,11:40,80.0,79.0,1.0,over 60 min,150
+Windsor,Windsor,Windsor,0.015,13:00,,,,,no connection,56
+Staines,Staines,Staines,0.015,13:00,11:50,70.0,69.0,1.0,over 60 min,56

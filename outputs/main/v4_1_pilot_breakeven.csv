@@ -1,0 +1,10 @@
+,value
+fleet,10.0
+breakeven_follow_location,0.032
+breakeven_fixed_location,0.0472
+breakeven_follow_half_carkm_location,0.063
+breakeven_follow_market,0.003
+breakeven_fixed_market,0.0043
+breakeven_follow_half_carkm_market,0.006
+west_breakeven_follow_half_carkm_location,0.078
+west_fleet,12.0

@@ -1,0 +1,504 @@
+{
+ "_readme": "Every model input with value, unit, evidence label ([P] published, [H] calculated, [A] assumed), source with page, and low/high range for sensitivity. Pages: printed page / PDF page. Scripts never hard-code numbers. Emission factors are DESNZ 2025 (reference year 2025). Two accounting boundaries are supported: 'full' (car tank-to-wheel plus well-to-tank, electricity incl. T&D and WTT) and 'reporting' (car tank-to-wheel, generation-only electricity), which matches Heathrow's Data Book. Blocks without a 'value' key (marginal_test, production_check) are read only by the scripts named in their 'note'.",
+ "staff_total": {
+  "value": 80000,
+  "low": 64000,
+  "high": 96000,
+  "unit": "colleagues",
+  "label": "P",
+  "source": "Heathrow Travel Report 2025, printed p.10 / PDF p.6 ('around 80,000 colleagues')"
+ },
+ "solo_share": {
+  "value": 0.52,
+  "low": 0.4,
+  "high": 0.65,
+  "unit": "-",
+  "label": "P (applied per corridor = A)",
+  "source": "Heathrow Travel Report 2025, printed p.17 / PDF p.9 (single-occupancy mode share 52%, 2024 Colleague Travel Survey)"
+ },
+ "arrival_share": {
+  "label": "P",
+  "source": "Heathrow Travel Report 2025, Fig. 2.1, printed p.10 / PDF p.6 (colleague time of arrival, 2024 survey); hours as used in Step A",
+  "value": {
+   "02:00": 0.06,
+   "04:00": 0.08,
+   "05:00": 0.12,
+   "06:00": 0.1,
+   "07:00": 0.09,
+   "08:00": 0.1,
+   "13:00": 0.09
+  }
+ },
+ "corridors": {
+  "label": "P (shares) / H (distance)",
+  "source": "Shares: Travel Report 2025 Fig. 4.6, printed p.18 / PDF p.10 (Spelthorne + Windsor & Maidenhead 3% split 50/50 [A]). Straight-line distance from Step A town-centre points to Heathrow Central Bus Station (51.4713, -0.4530) x road detour factor. Hounslow and Hillingdon (Uxbridge) points as in the Step A routing; set 'served' = no gap under the base rule, used only in gap-rule tests. Upper-bound areas: the western/south-western local authorities shown at 1% each in Travel Report 2025 Fig. 4.6 (Runnymede, Bracknell Forest, Wokingham, Surrey Heath, South Bucks), represented by their main town [A]; NOT routed in Step A, assumed to fail at every shift hour (upper bound). Reading (1%) left out because it has the RailAir coach and rail links to Heathrow. Breakdown of the other 52% (Fig. 4.6): ~21% other London boroughs (Brent+Harrow 2%, ten named boroughs at 1% incl. a second 'Hounslow' entry, Other London 9%); ~13% other South East (Reading, Guildford, Wycombe, Elmbridge, Crawley, Woking, Brighton & Hove at 1%, Other South East 6%); ~14% further (East of England 4, South West 4, Other England 4, Scotland/Wales 1, International 0.5, Clitheroe 1); 5% the five upper-bound districts. Rounded shares sum to slightly more than 52%.",
+  "value": {
+   "Windsor": {
+    "share": 0.015,
+    "lat": 51.4839,
+    "lon": -0.6044,
+    "set": "core"
+   },
+   "Staines": {
+    "share": 0.015,
+    "lat": 51.434,
+    "lon": -0.511,
+    "set": "core"
+   },
+   "Slough": {
+    "share": 0.06,
+    "lat": 51.5105,
+    "lon": -0.595,
+    "set": "core"
+   },
+   "Ealing": {
+    "share": 0.08,
+    "lat": 51.513,
+    "lon": -0.3089,
+    "set": "bus_only"
+   },
+   "Richmond": {
+    "share": 0.04,
+    "lat": 51.4613,
+    "lon": -0.3037,
+    "set": "bus_only"
+   },
+   "Hounslow": {
+    "share": 0.14,
+    "lat": 51.4675,
+    "lon": -0.3616,
+    "set": "served"
+   },
+   "Hillingdon": {
+    "share": 0.13,
+    "lat": 51.5462,
+    "lon": -0.4787,
+    "set": "served"
+   },
+   "Egham (Runnymede)": {
+    "share": 0.01,
+    "lat": 51.4317,
+    "lon": -0.5486,
+    "set": "upper_bound"
+   },
+   "Bracknell (Bracknell Forest)": {
+    "share": 0.01,
+    "lat": 51.4136,
+    "lon": -0.7505,
+    "set": "upper_bound"
+   },
+   "Wokingham": {
+    "share": 0.01,
+    "lat": 51.4112,
+    "lon": -0.8357,
+    "set": "upper_bound"
+   },
+   "Camberley (Surrey Heath)": {
+    "share": 0.01,
+    "lat": 51.337,
+    "lon": -0.742,
+    "set": "upper_bound"
+   },
+   "Beaconsfield (South Bucks)": {
+    "share": 0.01,
+    "lat": 51.611,
+    "lon": -0.644,
+    "set": "upper_bound"
+   }
+  }
+ },
+ "heathrow_point": {
+  "value": [
+   51.4713,
+   -0.453
+  ],
+  "label": "A",
+  "source": "Step A script (Central Bus Station, approx.)"
+ },
+ "road_detour": {
+  "value": 1.3,
+  "low": 1.15,
+  "high": 1.5,
+  "unit": "road km / straight km",
+  "label": "A",
+  "source": "Assumed circuity [A]. Checked on the Step A OpenStreetMap extract: shortest drivable OSM route / straight line = 1.14-1.92, mean 1.35, for the 8 area points inside the Step A extract (Staines 1.92 because the airfield is in between). Measured distances would raise the west saving by about 8%. Real driven routes are often longer than the shortest, so 1.3 is slightly cautious."
+ },
+ "gap_cells_file": {
+  "value": "data/routing/step_a_travel_times.csv",
+  "label": "H",
+  "source": "Step A r5py run of 22 Oct 2026 (single weekday, town centres); status != OK marks a gap cell"
+ },
+ "working_weeks": {
+  "value": 45.5,
+  "unit": "weeks/yr",
+  "label": "H",
+  "source": "Heathrow GHG Methodology 2025 p.20 (52.14 weeks minus 5 weeks leave and 1.6 weeks bank holidays)"
+ },
+ "shifts_per_week": {
+  "value": 5,
+  "low": 3.5,
+  "high": 5,
+  "unit": "days/week",
+  "label": "A",
+  "source": "Assumption; Heathrow uses survey working days (GHG Methodology 2025 p.20), not published"
+ },
+ "switch_rate": {
+  "value": 0.2,
+  "low": 0.1,
+  "high": 0.3,
+  "unit": "share of solo drivers in gap cells",
+  "label": "A",
+  "source": "Assumption, levels match companion study adoption tests (Surface Access Article p.10)"
+ },
+ "bus_abstraction": {
+  "value": 0.2,
+  "low": 0.0,
+  "high": 0.5,
+  "unit": "share of shuttle riders who previously used bus",
+  "label": "A",
+  "source": "Assumption (Research Plan 4.5); these riders save no car trip"
+ },
+ "car_factor": {
+  "value": 0.21124,
+  "low": 0.17955,
+  "high": 0.21124,
+  "unit": "kg CO2e per vehicle-km (TTW+WTT)",
+  "label": "P/H",
+  "source": "DESNZ 2025 full set: 'Passenger vehicles' average car, unknown fuel 0.16725 kg CO2e/km (TTW) + 'WTT- pass vehs & travel- land' average car unknown 0.04399 = 0.21124; low = 15% BEV share of colleague cars [A]"
+ },
+ "elec_location": {
+  "value": 0.2454,
+  "low": 0.15,
+  "high": 0.35,
+  "unit": "kg CO2e/kWh all-in",
+  "label": "H",
+  "source": "DESNZ 2025 full set: electricity generated 0.17700 + T&D 0.01853 + WTT generation 0.04590 + WTT T&D 0.00397 = 0.24540 kg CO2e/kWh; range 0.15-0.35 kept"
+ },
+ "elec_market": {
+  "value": 0.0225,
+  "unit": "kg CO2e/kWh",
+  "label": "H/A",
+  "source": "REGO supply: generation = 0 (Heathrow GHG Methodology 2025); DESNZ 2025 T&D 0.01853 + WTT T&D 0.00397 = 0.02250"
+ },
+ "shuttle_energy": {
+  "value": 0.55,
+  "low": 0.33,
+  "high": 1.0,
+  "unit": "kWh per vehicle-km",
+  "label": "A (literature)",
+  "source": "Central: trial-average battery-electric minibus 0.554 kWh/km (Huber et al. 2022, TR-D 102:103160). Low: measured electric minibus 0.327-0.342 kWh/km (Abraham et al. 2025, Energies 18(2):446) and 0.45 kWh/km modal for a 30-place minibus (Cignini et al. 2020, Batteries 6(2):26). High: 12 m e-bus ~1.0 kWh/km (Klaproth et al. 2025, WEVJ 16:419). Verify against full texts before citing."
+ },
+ "shuttle_capacity": {
+  "value": 16,
+  "unit": "seats",
+  "label": "A",
+  "source": "Typical electric minibus (15-22 places in sources above)"
+ },
+ "design_load_factor": {
+  "value": 0.8,
+  "unit": "-",
+  "label": "A",
+  "source": "Planning load factor for timetabled trips"
+ },
+ "routing_factor": {
+  "value": 1.1,
+  "low": 1.0,
+  "high": 1.6,
+  "unit": "shuttle km / car km",
+  "label": "A",
+  "source": "Research Plan 4.5 (S1 1.0-1.2, demand-responsive higher)"
+ },
+ "empty_running": {
+  "value": 1.0,
+  "low": 0.3,
+  "high": 1.0,
+  "unit": "empty km / loaded km",
+  "label": "A",
+  "source": "Timed one-way peaks: each loaded leg needs an empty positioning leg (r = 1); lower with through-routing/combined shifts"
+ },
+ "service_days": {
+  "value": 365,
+  "unit": "days/yr",
+  "label": "A",
+  "source": "Airport runs every day (Travel Report p.10)"
+ },
+ "avg_speed_kmh": {
+  "value": 35,
+  "unit": "km/h",
+  "label": "A",
+  "source": "Off-peak road speed for fleet sizing"
+ },
+ "layover_min": {
+  "value": 10,
+  "unit": "min",
+  "label": "A",
+  "source": "Assumed turnaround"
+ },
+ "staff_cut_needed_2030": {
+  "value": 24958,
+  "unit": "t CO2e/yr",
+  "label": "H",
+  "source": "Author benchmark: surface-access sub-target 747,879 x 0.51 = 381,418 t; passenger trend delivers 127,366 t of 152,324 t; Data Book 2025 p.9, Travel Report p.18"
+ },
+ "colleague_inventory_2025": {
+  "value": 135588,
+  "unit": "t CO2e",
+  "label": "P",
+  "source": "Heathrow Sustainability Data Book 2025 p.9 (Category 7 colleague surface access)"
+ },
+ "gap_rule": {
+  "value": {
+   "metric": "trip_minutes",
+   "threshold_min": 60
+  },
+  "label": "P/A",
+  "source": "Base rule as in Step A: walk + wait at stop + ride > 60 min, or no connection (60 min = Heathrow's reasonable commute, Travel Report 2025 printed p.28 [verify]). trip_minutes excludes early arrival wait at Heathrow; total_minutes includes it.",
+  "tests": [
+   {
+    "name": "Threshold 45 min",
+    "metric": "trip_minutes",
+    "threshold_min": 45
+   },
+   {
+    "name": "Threshold 75 min",
+    "metric": "trip_minutes",
+    "threshold_min": 75
+   },
+   {
+    "name": "Door-to-shift 60 min (incl. early-arrival wait)",
+    "metric": "total_minutes",
+    "threshold_min": 60
+   }
+  ]
+ },
+ "rail_first_arrival": {
+  "value": "06:00",
+  "label": "A",
+  "source": "Rail-aware set: for Ealing and Richmond only arrival hours before this time are treated as gaps, on the assumption that Elizabeth line / Piccadilly line / National Rail give a <60 min trip once they run. To be checked in TfL Journey Planner."
+ },
+ "shift_length_h": {
+  "value": 9,
+  "unit": "h",
+  "label": "A",
+  "source": "8 h shift + 1 h break; times the outbound (home) trip for fleet sizing only, does not affect carbon"
+ },
+ "correlations": {
+  "label": "A",
+  "source": "Spearman rank correlations imposed with a Gaussian copula (converted with r = 2 sin(pi rho/6)). Unlisted pairs independent.",
+  "value": [
+   {
+    "a": "switch_rate",
+    "b": "bus_abstraction",
+    "rho": 0.5,
+    "why": "A service attractive enough to pull drivers also pulls existing bus users"
+   },
+   {
+    "a": "staff_total",
+    "b": "shifts_per_week",
+    "rho": -0.5,
+    "why": "Headcount includes part-time staff: a larger headcount implies fewer shifts per person"
+   }
+  ]
+ },
+ "scenarios": {
+  "label": "A",
+  "source": "Service designs from Research Plan 4.5-4.6 (S1 fixed-route timed, S2 demand-responsive, S3 extended public bus) plus a parking policy overlay (P) and a 2030 horizon (H30). Overrides apply on top of the base inputs; a dict gives value/low/high for the Monte Carlo.",
+  "value": {
+   "S1": {
+    "name": "S1 Fixed-route timed minibus (base)",
+    "overrides": {}
+   },
+   "S2": {
+    "name": "S2 Demand-responsive small van",
+    "overrides": {
+     "shuttle_capacity": 8,
+     "shuttle_energy": {
+      "value": 0.34,
+      "low": 0.31,
+      "high": 0.45,
+      "source": "Abraham et al. 2025 (0.327-0.342 kWh/km minibus taxi); Cignini et al. 2020 (0.45 kWh/km) as upper end"
+     },
+     "routing_factor": {
+      "value": 1.4,
+      "low": 1.2,
+      "high": 1.6,
+      "source": "Door-to-door pick-up detour; Research Plan 4.5 (S2 higher than S1)"
+     },
+     "empty_running": {
+      "value": 0.6,
+      "low": 0.3,
+      "high": 1.0,
+      "source": "Dispatch chains inbound and outbound jobs; assumption"
+     }
+    }
+   },
+   "S3": {
+    "name": "S3 Extended public e-bus route",
+    "overrides": {
+     "shuttle_capacity": 70,
+     "shuttle_energy": {
+      "value": 1.0,
+      "low": 0.8,
+      "high": 1.3,
+      "source": "12 m e-bus about 1.0 kWh/km (Klaproth et al. 2025); range assumed"
+     },
+     "routing_factor": {
+      "value": 1.3,
+      "low": 1.1,
+      "high": 1.6,
+      "source": "All-stop public route; assumption"
+     },
+     "switch_rate": {
+      "value": 0.1,
+      "low": 0.05,
+      "high": 0.2,
+      "source": "Not timed to shifts and slower than a shuttle; assumption, below S1"
+     }
+    }
+   },
+   "P": {
+    "name": "S1 + staff parking management",
+    "overrides": {
+     "switch_rate": {
+      "value": 0.3,
+      "low": 0.2,
+      "high": 0.4,
+      "source": "Free workplace parking cancels much of the effect of transit benefits (Hamre and Buehler 2014); parking charge as lever (Ison et al. 2007). Uplift is an assumption"
+     }
+    }
+   },
+   "H30": {
+    "name": "S1 in 2030 (cleaner grid and car fleet)",
+    "overrides": {
+     "elec_location": {
+      "value": 0.1,
+      "low": 0.05,
+      "high": 0.15,
+      "source": "Assumed all-in 2030 factor under the UK clean power 2030 goal; verify against DESNZ projections"
+     },
+     "car_factor": {
+      "value": 0.173,
+      "low": 0.155,
+      "high": 0.19,
+      "source": "Assumed: about 20% of colleague car-km electric by 2030 (10-30%); 0.8 x 0.2109 + 0.2 x 0.19 kWh/km x 0.10"
+     }
+    }
+   }
+  }
+ },
+ "upper_bound_rule": {
+  "value": "all_hours",
+  "label": "A",
+  "source": "Upper bound: every tested shift hour is a gap for the 'upper_bound' areas, as for Windsor. Shares are rounded 1% values (true value 0.5-1.5%)."
+ },
+ "car_factor_ttw": {
+  "value": 0.16725,
+  "low": 0.14211,
+  "high": 0.16725,
+  "source": "DESNZ 2025 average car unknown fuel, tank-to-wheel only (Heathrow reporting boundary: Data Book 2025 p.9-10 reports colleague WTT, 36,267 t in 2025, separately from the 135,588 t Category 7 figure). Low = 15% BEV [A]"
+ },
+ "elec_location_gen": {
+  "value": 0.177,
+  "source": "DESNZ 2025 electricity generated (Scope 2 location, no T&D/WTT): reporting boundary"
+ },
+ "elec_market_gen": {
+  "value": 0.0,
+  "source": "REGO-backed supply, generation only: reporting boundary"
+ },
+ "desnz2024_check": {
+  "value": {
+   "car_factor": 0.2109,
+   "elec_location": 0.27522,
+   "elec_market": 0.02227
+  },
+  "source": "DESNZ 2024 factor set, kept to show the effect of the factor-year change"
+ },
+ "benchmarks": {
+  "value": {
+   "author_passenger_trend": 24958,
+   "passenger_80pct_of_trend": 50431,
+   "staff_own_49pct_cut": 76667
+  },
+  "source": "Surface-access 2030 level 381,418 t; 2025 level 533,742 t; gap 152,324 t. (a) passenger trend delivers 127,366 t -> staff 24,958 t; (b) passengers deliver 80% of trend (101,893 t) -> staff 50,431 t; (c) colleagues cut 49% from their own 2019 level 115,531 t -> 2030 level 58,921 t, i.e. 76,667 t below 2025 (135,588 t). All on Heathrow's reporting boundary (no WTT)."
+ },
+ "uptake_grid": {
+  "value": [
+   0.0,
+   0.01,
+   0.02,
+   0.03,
+   0.04,
+   0.05,
+   0.06,
+   0.08,
+   0.1,
+   0.12,
+   0.15,
+   0.2,
+   0.25,
+   0.3,
+   0.35,
+   0.4,
+   0.5
+  ],
+  "source": "Break-even uptake analysis: net saving across switching rates instead of a single assumed 20%/30%"
+ },
+ "rail_cut_tests": {
+  "value": [
+   "05:00",
+   "06:00",
+   "07:00"
+  ],
+  "source": "Sensitivity of the rail-aware set to the assumed first useful rail arrival [A]"
+ },
+ "gap_exposure_file": {
+  "value": "outputs/gap_cells/gap_exposure.csv",
+  "source": "Routing results (data/routing/to_work.csv) processed by gap_exposure.py. Gap = no feasible journey (trip <= 60 min) departing 10-120 min before the shift and arriving by shift start."
+ },
+ "gap_exposure_rule": {
+  "value": "base",
+  "source": "base = weekdays Tue 27 + Thu 29 Oct 2026, terminals CBS/T4/T5, centre + neighbourhood points (Windsor centre point excluded as a snapping artefact). Tests: v1, cbs, best, weekend."
+ },
+ "marginal_test": {
+  "note": "Used only with  python shuttle_model.py --marginal  (marginal electricity test): these entries replace the ones above. Location-based grid factor x1.25 (value/low/high and generation-only); market factors unchanged (REGO). Sources: Mehlig, ApSimon & Staffell 2022 (TR-D 110:103430); Tang et al. 2021 (iScience 24:103499).",
+  "overrides": {
+   "elec_location": {
+    "value": 0.30675,
+    "low": 0.1875,
+    "high": 0.4375,
+    "unit": "kg CO2e/kWh all-in",
+    "label": "H",
+    "source": "DESNZ 2025 full set: electricity generated 0.17700 + T&D 0.01853 + WTT generation 0.04590 + WTT T&D 0.00397 = 0.24540 kg CO2e/kWh; range 0.15-0.35 kept | Marginal test: x1.25, marginal emission factors for GB EV charging ~25% above average (Mehlig, ApSimon & Staffell 2022, TR-D 110:103430; Tang et al. 2021, iScience 24:103499)."
+   },
+   "elec_location_gen": {
+    "value": 0.22125,
+    "source": "DESNZ 2025 electricity generated (Scope 2 location, no T&D/WTT): reporting boundary | Marginal test: x1.25, marginal emission factors for GB EV charging ~25% above average (Mehlig, ApSimon & Staffell 2022, TR-D 110:103430; Tang et al. 2021, iScience 24:103499)."
+   }
+  }
+ },
+ "production_check": {
+  "note": "Screening check, outside the Category 7 boundary: vehicle and battery production of the shuttles, used only by the production screening at the end of shuttle_model.py (no 'value' key, so the main model ignores it). Source: Huber et al. 2022, TR-D 102:103160, Table 3 (g CO2e per passenger-km, near-future use case) and Sec. 2.3 (average occupancy 5, 20,000 km/yr, 7-year life limited by the 33 kWh battery).",
+  "huber_g_per_pkm": {
+   "battery_production": 11.0,
+   "further_bus_components": 18.0,
+   "automated_driving_components": 1.25,
+   "final_assembly": 0.19,
+   "end_of_life": 1.17
+  },
+  "exclude": [
+   "automated_driving_components"
+  ],
+  "huber_occupancy": 5,
+  "huber_annual_km": 20000,
+  "huber_life_years": 7,
+  "longer_life_factor": 2,
+  "longer_life_note": "Test: vehicle runs twice Huber's lifetime km with one battery replacement (battery counted twice, other components once).",
+  "huber_battery_kWh": 33,
+  "review_battery_kgCO2e_per_kWh": {
+   "median": 120,
+   "q25": 70,
+   "q75": 175
+  },
+  "sources_pages": "Huber et al. 2022: Table 3 p.6 (g CO2e/pkm by stage), Sec. 2.3 p.4 (33 kWh battery, 7-year life, 20,000 km/yr, replacement if life exceeds 7 years), p.6 (average occupancy 5). Aichberger & Jungmeier 2020, Energies 13:6345, abstract: battery production median 120 kg CO2e/kWh (25-75%: 70-175), 50 publications, current batteries expected in the lower range. Longer-life case B is an author test [A]."
+ }
+}

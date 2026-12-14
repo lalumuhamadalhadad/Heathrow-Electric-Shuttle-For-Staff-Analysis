@@ -1,0 +1,16 @@
+case,corridor_set,net_t_location,net_t_market
+low (all worse),west,-178.2,33.3
+low (all worse),west+rail-aware,-235.2,47.9
+low (all worse),west+bus-only,-302.5,76.1
+low (all worse),west+upper-bound,-909.6,100.3
+low (all worse),west+rail-aware+upper-bound,-966.5,114.9
+central,west,183.2,269.7
+central,west+rail-aware,267.1,381.7
+central,west+bus-only,419.6,583.5
+central,west+upper-bound,611.6,931.8
+central,west+rail-aware+upper-bound,695.4,1043.8
+high (all better),west,688.0,714.4
+high (all better),west+rail-aware,973.2,1009.6
+high (all better),west+bus-only,1488.2,1541.4
+high (all better),west+upper-bound,2382.8,2472.6
+high (all better),west+rail-aware+upper-bound,2667.9,2767.8

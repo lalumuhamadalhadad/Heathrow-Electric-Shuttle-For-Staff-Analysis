@@ -1,0 +1,11 @@
+scope,basis,breakeven_switch_rate,breakeven_fixed_timetable
+west,location,0.039,0.054
+west,market,0.004,0.005
+Windsor,location,0.056,0.0555
+Windsor,market,0.006,0.0051
+Staines,location,0.269,0.2689
+Staines,market,0.025,0.0247
+Slough,location,0.022,0.044
+Slough,market,0.003,0.004
+west+rail-aware,location,0.037,0.0507
+west+rail-aware,market,0.004,0.0046

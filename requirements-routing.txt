@@ -1,0 +1,5 @@
+# Only for routing.py. Also requires Java 21 (e.g. Eclipse Temurin).
+-r requirements.txt
+r5py>=0.1
+geopandas>=0.14
+shapely>=2.0

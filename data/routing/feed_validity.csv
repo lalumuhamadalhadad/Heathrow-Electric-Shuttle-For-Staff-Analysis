@@ -1,0 +1,3 @@
+feed,file_modified,feed_publisher_name,feed_start_date,feed_end_date,feed_version,calendar_min_start,calendar_max_end
+gtfs_london.zip,2026-10-22,Bus Open Data Service (BODS),20261022,20270829,20261022_032716,20261022,20270801
+gtfs_south_east.zip,2026-10-22,Bus Open Data Service (BODS),20261022,20270901,20261022_033010,20261022,20270901

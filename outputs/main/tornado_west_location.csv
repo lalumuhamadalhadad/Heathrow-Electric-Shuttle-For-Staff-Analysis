@@ -1,0 +1,12 @@
+param,low_value,high_value,net_at_low,net_at_high,swing
+switch_rate,0.1,0.3,84.81,334.1,249.29
+solo_share,0.4,0.65,153.21,271.02,117.81
+staff_total,64000.0,96000.0,158.69,257.19,98.5
+shuttle_energy,0.33,1.0,231.75,140.77,90.98
+shifts_per_week,3.5,5.0,137.09,201.88,64.79
+elec_location,0.15,0.35,230.91,170.04,60.87
+road_detour,1.15,1.5,178.58,232.94,54.35
+car_factor,0.18,0.21,160.39,201.88,41.49
+routing_factor,1.0,1.6,208.67,167.93,40.74
+empty_running,0.3,1.0,228.02,201.88,26.14
+bus_abstraction,0.0,0.5,214.0,192.79,21.21

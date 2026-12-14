@@ -1,0 +1,13 @@
+car_km_removed,electricity,production,car_t,shuttle_electricity_t,production_t,net_t
+1.0,average (DESNZ 2025),none,276.6,74.7,0.0,201.9
+1.0,average (DESNZ 2025),A: Huber lifetime,276.6,74.7,84.0,117.9
+1.0,average (DESNZ 2025),"B: double lifetime, one battery replacement",276.6,74.7,57.2,144.7
+1.0,marginal (x1.25),none,276.6,93.4,0.0,183.2
+1.0,marginal (x1.25),A: Huber lifetime,276.6,93.4,84.0,99.2
+1.0,marginal (x1.25),"B: double lifetime, one battery replacement",276.6,93.4,57.2,126.0
+0.5,average (DESNZ 2025),none,138.3,74.7,0.0,63.6
+0.5,average (DESNZ 2025),A: Huber lifetime,138.3,74.7,84.0,-20.4
+0.5,average (DESNZ 2025),"B: double lifetime, one battery replacement",138.3,74.7,57.2,6.4
+0.5,marginal (x1.25),none,138.3,93.4,0.0,44.9
+0.5,marginal (x1.25),A: Huber lifetime,138.3,93.4,84.0,-39.1
+0.5,marginal (x1.25),"B: double lifetime, one battery replacement",138.3,93.4,57.2,-12.3

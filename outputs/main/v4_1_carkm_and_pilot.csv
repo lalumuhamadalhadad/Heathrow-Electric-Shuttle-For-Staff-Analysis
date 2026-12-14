@@ -1,0 +1,13 @@
+scope,basis,car_km_removed,trips_day,car_t,shuttle_t,net_t,breakeven_fixed_timetable
+west,"full, location",1.0,56.0,276.6,74.7,201.9,0.054
+west,"full, location",0.5,56.0,138.3,74.7,63.6,0.108
+Slough+Windsor,"full, location",1.0,42.0,268.1,63.3,204.8,0.0472
+Slough+Windsor,"full, location",0.5,42.0,134.0,63.3,70.8,0.0944
+west,"reporting, location",1.0,56.0,219.0,53.9,165.1,0.0492
+west,"reporting, location",0.5,56.0,109.5,53.9,55.6,0.0984
+Slough+Windsor,"reporting, location",1.0,42.0,212.3,45.7,166.6,0.043
+Slough+Windsor,"reporting, location",0.5,42.0,106.1,45.7,60.5,0.086
+west,"full, market",1.0,56.0,276.6,6.8,269.7,0.005
+west,"full, market",0.5,56.0,138.3,6.8,131.4,0.0099
+Slough+Windsor,"full, market",1.0,42.0,268.1,5.8,262.3,0.0043
+Slough+Windsor,"full, market",0.5,42.0,134.0,5.8,128.2,0.0087

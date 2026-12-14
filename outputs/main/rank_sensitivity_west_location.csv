@@ -1,0 +1,12 @@
+param,spearman_rho
+switch_rate,0.687
+solo_share,0.332
+shuttle_energy,-0.297
+staff_total,0.279
+shifts_per_week,0.253
+elec_location,-0.223
+car_factor,0.145
+routing_factor,-0.141
+road_detour,0.127
+empty_running,-0.124
+bus_abstraction,-0.087

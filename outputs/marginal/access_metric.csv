@@ -1,0 +1,14 @@
+corridor_set,corridor,gap_hours,colleagues_in_gap,colleagues_per_day,solo_drivers_in_gap,non_drivers_in_gap
+west,Windsor,7,546.9,340.9,284.4,262.5
+west,Staines,7,112.9,70.4,58.7,54.2
+west,Slough,7,1380.4,860.4,717.8,662.6
+west+rail-aware,Windsor,7,546.9,340.9,284.4,262.5
+west+rail-aware,Staines,7,112.9,70.4,58.7,54.2
+west+rail-aware,Slough,7,1380.4,860.4,717.8,662.6
+west+rail-aware,Ealing,3,610.9,380.8,317.7,293.3
+west+rail-aware,Richmond,3,198.9,124.0,103.4,95.5
+west+bus-only,Windsor,7,546.9,340.9,284.4,262.5
+west+bus-only,Staines,7,112.9,70.4,58.7,54.2
+west+bus-only,Slough,7,1380.4,860.4,717.8,662.6
+west+bus-only,Ealing,7,1666.8,1038.9,866.7,800.1
+west+bus-only,Richmond,7,604.1,376.5,314.1,290.0

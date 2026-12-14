@@ -1,0 +1,67 @@
+area,point,date,route,trips,first_arr,last_arr,min_ride,stops
+Slough,Britwell,Sat 31 Oct 2026,7,45,04:10:00,24:05:00,55.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Slough,Britwell,Sun 1 Nov 2026,7,38,04:08:00,24:05:00,54.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Slough,Britwell,Thu 29 Oct 2026,7,39,04:10:00,24:06:00,55.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Slough,Britwell,Thu 29 Oct 2026,7X,23,06:59:00,18:23:00,59.0,Heathrow Central Bus Station
+Slough,Britwell,Tue 27 Oct 2026,7,39,04:10:00,24:06:00,55.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Slough,Britwell,Tue 27 Oct 2026,7X,23,06:59:00,18:23:00,59.0,Heathrow Central Bus Station
+Slough,Cippenham,Sat 31 Oct 2026,5,20,03:54:00,22:54:00,46.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Slough,Cippenham,Sat 31 Oct 2026,704,15,07:05:00,21:29:00,40.0,Heathrow Terminal 5
+Slough,Cippenham,Sat 31 Oct 2026,A4,46,03:26:00,26:56:00,31.0,Heathrow Central Bus Station
+Slough,Cippenham,Sun 1 Nov 2026,5,18,03:54:00,22:54:00,46.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Slough,Cippenham,Sun 1 Nov 2026,704,10,09:01:00,18:08:00,36.0,Heathrow Terminal 5
+Slough,Cippenham,Sun 1 Nov 2026,A4,46,03:25:00,26:58:00,32.0,Heathrow Central Bus Station
+Slough,Cippenham,Thu 29 Oct 2026,5,20,03:54:00,22:54:00,46.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Slough,Cippenham,Thu 29 Oct 2026,704,15,06:35:00,21:32:00,40.0,Heathrow Terminal 5
+Slough,Cippenham,Thu 29 Oct 2026,A4,69,03:25:00,26:58:00,33.0,Heathrow Central Bus Station
+Slough,Cippenham,Tue 27 Oct 2026,5,20,03:54:00,22:54:00,46.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Slough,Cippenham,Tue 27 Oct 2026,704,15,06:35:00,21:32:00,40.0,Heathrow Terminal 5
+Slough,Cippenham,Tue 27 Oct 2026,A4,69,03:25:00,26:58:00,33.0,Heathrow Central Bus Station
+Slough,Langley,Sat 31 Oct 2026,7,45,04:10:00,24:05:00,24.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Slough,Langley,Sun 1 Nov 2026,7,38,04:08:00,24:05:00,23.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Slough,Langley,Thu 29 Oct 2026,7,41,04:10:00,24:06:00,25.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Slough,Langley,Thu 29 Oct 2026,7X,23,06:59:00,18:23:00,24.0,Heathrow Central Bus Station
+Slough,Langley,Tue 27 Oct 2026,7,41,04:10:00,24:06:00,25.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Slough,Langley,Tue 27 Oct 2026,7X,23,06:59:00,18:23:00,24.0,Heathrow Central Bus Station
+Slough,Slough,Sat 31 Oct 2026,5,20,03:54:00,22:54:00,29.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Slough,Slough,Sat 31 Oct 2026,7,45,04:10:00,24:05:00,39.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Slough,Slough,Sat 31 Oct 2026,703,43,00:22:00,23:23:00,22.0,Heathrow Terminal 5
+Slough,Slough,Sat 31 Oct 2026,704,15,07:05:00,21:29:00,22.0,Heathrow Terminal 5
+Slough,Slough,Sat 31 Oct 2026,8,27,07:13:00,20:20:00,70.0,Heathrow Terminal 5
+Slough,Slough,Sat 31 Oct 2026,A4,46,03:26:00,26:56:00,24.0,Heathrow Central Bus Station
+Slough,Slough,Sun 1 Nov 2026,5,20,03:54:00,22:54:00,23.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Slough,Slough,Sun 1 Nov 2026,7,38,04:08:00,24:05:00,38.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Slough,Slough,Sun 1 Nov 2026,703,43,00:22:00,23:23:00,22.0,Heathrow Terminal 5
+Slough,Slough,Sun 1 Nov 2026,704,10,09:01:00,18:08:00,22.0,Heathrow Terminal 5
+Slough,Slough,Sun 1 Nov 2026,8,22,08:20:00,19:20:00,65.0,Heathrow Terminal 5
+Slough,Slough,Sun 1 Nov 2026,A4,46,03:25:00,26:58:00,26.0,Heathrow Central Bus Station
+Slough,Slough,Thu 29 Oct 2026,5,20,03:54:00,22:54:00,29.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Slough,Slough,Thu 29 Oct 2026,7,41,04:10:00,24:06:00,39.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Slough,Slough,Thu 29 Oct 2026,703,43,00:22:00,23:23:00,22.0,Heathrow Terminal 5
+Slough,Slough,Thu 29 Oct 2026,704,15,06:35:00,21:32:00,22.0,Heathrow Terminal 5
+Slough,Slough,Thu 29 Oct 2026,7X,23,06:59:00,18:23:00,39.0,Heathrow Central Bus Station
+Slough,Slough,Thu 29 Oct 2026,8,29,06:13:00,20:15:00,67.0,Heathrow Terminal 5
+Slough,Slough,Thu 29 Oct 2026,A4,69,03:25:00,26:58:00,26.0,Heathrow Central Bus Station
+Slough,Slough,Tue 27 Oct 2026,5,20,03:54:00,22:54:00,29.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Slough,Slough,Tue 27 Oct 2026,7,41,04:10:00,24:06:00,39.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Slough,Slough,Tue 27 Oct 2026,703,43,00:22:00,23:23:00,22.0,Heathrow Terminal 5
+Slough,Slough,Tue 27 Oct 2026,704,15,06:35:00,21:32:00,22.0,Heathrow Terminal 5
+Slough,Slough,Tue 27 Oct 2026,7X,23,06:59:00,18:23:00,39.0,Heathrow Central Bus Station
+Slough,Slough,Tue 27 Oct 2026,8,29,06:13:00,20:15:00,67.0,Heathrow Terminal 5
+Slough,Slough,Tue 27 Oct 2026,A4,69,03:25:00,26:58:00,26.0,Heathrow Central Bus Station
+Windsor,Datchet,Sat 31 Oct 2026,5,20,03:54:00,22:54:00,17.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Windsor,Datchet,Sun 1 Nov 2026,5,20,03:54:00,22:54:00,16.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Windsor,Datchet,Thu 29 Oct 2026,5,20,03:54:00,22:54:00,17.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Windsor,Datchet,Tue 27 Oct 2026,5,20,03:54:00,22:54:00,17.0,Heathrow Central Bus Station | Heathrow Terminal 5
+Windsor,Old Windsor,Sat 31 Oct 2026,8,27,07:13:00,20:20:00,48.0,Heathrow Terminal 5
+Windsor,Old Windsor,Sun 1 Nov 2026,8,22,08:20:00,19:20:00,43.0,Heathrow Terminal 5
+Windsor,Old Windsor,Thu 29 Oct 2026,8,29,06:13:00,20:15:00,45.0,Heathrow Terminal 5
+Windsor,Old Windsor,Tue 27 Oct 2026,8,29,06:13:00,20:15:00,45.0,Heathrow Terminal 5
+Windsor,Windsor,Sat 31 Oct 2026,703,36,03:52:00,23:23:00,36.0,Heathrow Terminal 5
+Windsor,Windsor,Sat 31 Oct 2026,8,27,07:13:00,20:20:00,57.0,Heathrow Terminal 5
+Windsor,Windsor,Sun 1 Nov 2026,703,36,03:52:00,23:23:00,36.0,Heathrow Terminal 5
+Windsor,Windsor,Sun 1 Nov 2026,8,22,08:20:00,19:20:00,53.0,Heathrow Terminal 5
+Windsor,Windsor,Thu 29 Oct 2026,703,36,03:52:00,23:23:00,36.0,Heathrow Terminal 5
+Windsor,Windsor,Thu 29 Oct 2026,8,29,06:13:00,20:15:00,55.0,Heathrow Terminal 5
+Windsor,Windsor,Tue 27 Oct 2026,703,36,03:52:00,23:23:00,36.0,Heathrow Terminal 5
+Windsor,Windsor,Tue 27 Oct 2026,8,29,06:13:00,20:15:00,55.0,Heathrow Terminal 5
