@@ -267,3 +267,52 @@ GAP RULE TEST (S1 central)
                                Threshold 75 min all seven areas         13                            Windsor,Staines,Ealing,Richmond       1535.0           335.0         399.4
 Door-to-shift 60 min (incl. early-arrival wait)            west         13                                     Windsor,Staines,Slough        823.7           150.4         182.2
 Door-to-shift 60 min (incl. early-arrival wait) all seven areas         32 Windsor,Staines,Slough,Ealing,Richmond,Hounslow,Hillingdon       6547.8          1302.3        1531.4
+
+CAR-KM REMOVED AND PILOT
+              scope                basis  car_km_removed  trips_day  car_t  shuttle_t  net_t  breakeven_fixed_timetable
+0             west       full, location             1.0       56.0  276.6       74.7  201.9                     0.0540
+1             west       full, location             0.5       56.0  138.3       74.7   63.6                     0.1080
+2   Slough+Windsor       full, location             1.0       42.0  268.1       63.3  204.8                     0.0472
+3   Slough+Windsor       full, location             0.5       42.0  134.0       63.3   70.8                     0.0944
+4             west  reporting, location             1.0       56.0  219.0       53.9  165.1                     0.0492
+5             west  reporting, location             0.5       56.0  109.5       53.9   55.6                     0.0984
+6   Slough+Windsor  reporting, location             1.0       42.0  212.3       45.7  166.6                     0.0430
+7   Slough+Windsor  reporting, location             0.5       42.0  106.1       45.7   60.5                     0.0860
+8             west         full, market             1.0       56.0  276.6        6.8  269.7                     0.0050
+9             west         full, market             0.5       56.0  138.3        6.8  131.4                     0.0099
+10  Slough+Windsor         full, market             1.0       42.0  268.1        5.8  262.3                     0.0043
+11  Slough+Windsor         full, market             0.5       42.0  134.0        5.8  128.2                     0.0087
+
+NEGATIVE MONTE CARLO DRAWS (S1)
+    scenario  correlated                 corridor_set     basis      median  n_negative  n_negative_reporting
+0        S1        True                         west  location  157.404577           4                     2
+1        S1        True                         west    market  230.209371           0                     0
+2        S1        True              west+rail-aware  location  226.899103           2                     2
+3        S1        True              west+rail-aware    market  325.805772           0                     0
+4        S1        True                west+bus-only  location  357.797563           1                     0
+5        S1        True                west+bus-only    market  498.605164           0                     0
+6        S1        True             west+upper-bound  location  510.838483          40                    19
+7        S1        True             west+upper-bound    market  793.706489           0                     0
+8        S1        True  west+rail-aware+upper-bound  location  580.045273          30                    13
+9        S1        True  west+rail-aware+upper-bound    market  889.343582           0                     0
+10       S1       False                         west  location  157.710545           4                     2
+11       S1       False                         west    market  230.414331           0                     0
+12       S1       False              west+rail-aware  location  226.834375           3                     2
+13       S1       False              west+rail-aware    market  325.954807           0                     0
+14       S1       False                west+bus-only  location  358.394846           1                     1
+15       S1       False                west+bus-only    market  498.801191           0                     0
+16       S1       False             west+upper-bound  location  511.767834          51                    19
+17       S1       False             west+upper-bound    market  793.537125           0                     0
+18       S1       False  west+rail-aware+upper-bound  location  581.105022          41                    16
+19       S1       False  west+rail-aware+upper-bound    market  889.287105           0                     0
+
+SLOUGH-WINDSOR PILOT AND WEST BREAK-EVEN (half car-km test)
+ fleet                                        10.0000
+breakeven_follow_location                     0.0320
+breakeven_fixed_location                      0.0472
+breakeven_follow_half_carkm_location          0.0630
+breakeven_follow_market                       0.0030
+breakeven_fixed_market                        0.0043
+breakeven_follow_half_carkm_market            0.0060
+west_breakeven_follow_half_carkm_location     0.0780
+west_fleet                                   12.0000

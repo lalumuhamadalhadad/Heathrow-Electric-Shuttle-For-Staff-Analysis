@@ -1,9 +1,0 @@
-rule,scope,gap_cells,areas_with_gap,solo_in_gap,net_t_location,net_t_market
-Base: trip > 60 min,west,13,"Windsor,Staines,Slough",823.7,141.6,182.2
-Base: trip > 60 min,all seven areas,24,"Windsor,Staines,Slough,Ealing,Richmond",3319.7,673.1,843.7
-Threshold 45 min,west,15,"Windsor,Staines,Slough",948.5,155.6,199.9
-Threshold 45 min,all seven areas,34,"Windsor,Staines,Slough,Ealing,Richmond,Hounslow,Hillingdon",6764.2,1246.6,1540.3
-Threshold 75 min,west,8,"Windsor,Staines",436.8,82.9,108.9
-Threshold 75 min,all seven areas,13,"Windsor,Staines,Ealing,Richmond",1535.0,317.3,399.4
-Door-to-shift 60 min (incl. early-arrival wait),west,13,"Windsor,Staines,Slough",823.7,141.6,182.2
-Door-to-shift 60 min (incl. early-arrival wait),all seven areas,32,"Windsor,Staines,Slough,Ealing,Richmond,Hounslow,Hillingdon",6547.8,1239.3,1531.4
