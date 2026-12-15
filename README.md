@@ -24,7 +24,7 @@ The study first finds where and when the public bus network fails Heathrow staff
 Requires Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/lalumuhamadalhadad/heathrow-electric-staff-shuttles.git
+git clone https://github.com/lalumuhamadalhadad/Heathrow-Electric-Shuttle-For-Staff-Analysis.git
 cd heathrow-electric-staff-shuttles
 pip install -r requirements.txt
 python run_all.py --check
