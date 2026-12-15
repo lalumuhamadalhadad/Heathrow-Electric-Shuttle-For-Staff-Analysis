@@ -25,7 +25,7 @@ Requires Python 3.10 or newer.
 
 ```bash
 git clone https://github.com/lalumuhamadalhadad/Heathrow-Electric-Shuttle-For-Staff-Analysis.git
-cd heathrow-electric-staff-shuttles
+cd Heathrow-Electric-Shuttle-For-Staff-Analysis
 pip install -r requirements.txt
 python run_all.py --check
 ```
